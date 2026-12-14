@@ -1,6 +1,6 @@
 # BCdata
 
-BCSFE用の『にゃんこ大戦争』ゲームデータ。日本版16.0.3の `DataLocal` と `resLocal` を収録しています。
+BCSFE用の『にゃんこ大戦争』ゲームデータ。日本版16.1.0と16.0.3の `DataLocal` と `resLocal` を収録しています。
 
 ## BCSFEで使う
 
